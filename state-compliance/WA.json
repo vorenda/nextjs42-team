@@ -1,0 +1,65 @@
+{
+  "stateCode": "WA",
+  "stateName": "Washington",
+  "serviceNiche": "Title Loans",
+  "lastUpdated": "2025-02-15",
+  "researchSources": [
+    "Washington Department of Financial Institutions (DFI)",
+    "Washington Consumer Loan Act (RCW 31.04)",
+    "Washington Administrative Code"
+  ],
+  "legalStatus": {
+    "isLegal": true,
+    "loanTypeAllowed": "Vehicle title loans under Consumer Loan Company licensing",
+    "restrictions": "Lenders must be licensed by DFI. Interest rates are tiered based on loan amount."
+  },
+  "regulations": {
+    "maxLoanAmount": "No statutory maximum",
+    "maxAPR": "Tiered: 25% on first $500, 21% on $500-$1,000, 15% on amounts over $1,000",
+    "maxLoanTerm": "No statutory maximum",
+    "minLoanTerm": "60 days for small loans",
+    "allowsRollover": false,
+    "coolingOffPeriod": "Restricted to prevent debt cycles"
+  },
+  "fees": {
+    "maxOriginationFee": "Included in tiered rate structure",
+    "maxLatePaymentFee": "Regulated under Consumer Loan Act"
+  },
+  "licensing": {
+    "required": true,
+    "licenseType": "Consumer Loan Company License",
+    "regulatoryBody": "Department of Financial Institutions (DFI)",
+    "regulatoryUrl": "https://dfi.wa.gov"
+  },
+  "consumerProtections": {
+    "rightToRescind": {
+      "available": true,
+      "period": "1 business day for certain small loans"
+    },
+    "requiredDisclosures": [
+      "Annual Percentage Rate (APR)",
+      "Total finance charges",
+      "Payment schedule",
+      "Prepayment rights",
+      "Default consequences"
+    ],
+    "prohibitedPractices": [
+      "Wage assignment clauses",
+      "Rollover practices that create debt cycles",
+      "Operating without Consumer Loan Company license",
+      "Charging rates above tiered maximums"
+    ]
+  },
+  "cityPageContent": {
+    "headline": "Understanding Title Loans Laws in Washington",
+    "intro": "Washington State provides moderate protections for title loan borrowers through tiered interest rate caps and licensing requirements. The Department of Financial Institutions (DFI) oversees all consumer loan companies in the state.",
+    "keyPoints": [
+      "All title lenders must be licensed by the Washington DFI",
+      "Interest rates are capped: 25% on first $500, 21% on $500-$1,000, 15% over $1,000",
+      "Minimum loan term is 60 days for small loans",
+      "Wage assignment clauses are prohibited in Washington",
+      "You can prepay your loan at any time without penalty"
+    ],
+    "disclaimer": "This information is for general guidance only and does not constitute legal advice. Washington lending laws may change. For specific advice regarding your situation, please consult a licensed attorney or contact the DFI directly at dfi.wa.gov."
+  }
+}

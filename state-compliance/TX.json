@@ -1,0 +1,70 @@
+{
+  "stateCode": "TX",
+  "stateName": "Texas",
+  "serviceNiche": "Title Loans",
+  "lastUpdated": "2025-02-15",
+  "researchSources": [
+    "Texas Office of Consumer Credit Commissioner (OCCC)",
+    "Texas Finance Code",
+    "Local city ordinances (Austin, Dallas, Houston, San Antonio)"
+  ],
+  "legalStatus": {
+    "isLegal": true,
+    "loanTypeAllowed": "Vehicle title loans through Credit Access Businesses (CABs)",
+    "restrictions": "CABs must be licensed by OCCC. Many cities have local ordinances with additional restrictions."
+  },
+  "regulations": {
+    "maxLoanAmount": "No statutory maximum (local ordinances may limit to 3% of gross monthly income or vehicle value)",
+    "maxAPR": "No statutory cap - effective APRs can exceed 200-300%",
+    "maxLoanTerm": "No statutory maximum",
+    "allowsRollover": true,
+    "coolingOffPeriod": "Local ordinances in major cities limit to 4 rollovers maximum"
+  },
+  "fees": {
+    "maxOriginationFee": "No statutory limit",
+    "maxLatePaymentFee": "No statutory limit"
+  },
+  "licensing": {
+    "required": true,
+    "licenseType": "Credit Access Business (CAB) License",
+    "regulatoryBody": "Office of Consumer Credit Commissioner (OCCC)",
+    "regulatoryUrl": "https://occc.texas.gov"
+  },
+  "consumerProtections": {
+    "rightToRescind": {
+      "available": false,
+      "period": "No statutory rescission period"
+    },
+    "requiredDisclosures": [
+      "Annual Percentage Rate (APR)",
+      "Total finance charges",
+      "Total repayment amount",
+      "Payment schedule",
+      "Refinancing disclosure statement"
+    ],
+    "prohibitedPractices": [
+      "Operating without CAB license",
+      "Failing to provide required disclosures"
+    ]
+  },
+  "localOrdinances": {
+    "citiesWithRestrictions": ["Austin", "Dallas", "Houston", "San Antonio", "El Paso", "Fort Worth"],
+    "commonRestrictions": [
+      "Maximum 4 refinances/rollovers",
+      "Each payment must reduce principal by at least 25%",
+      "Loan amount cannot exceed lesser of vehicle value or 3% of gross monthly income"
+    ]
+  },
+  "cityPageContent": {
+    "headline": "Understanding Title Loans Laws in Texas",
+    "intro": "Texas allows title loans through licensed Credit Access Businesses (CABs). While state regulations are permissive, many major cities including Dallas and Houston have enacted local ordinances to provide additional consumer protections.",
+    "keyPoints": [
+      "All title lenders must be licensed as Credit Access Businesses by the Texas OCCC",
+      "Texas does not cap APR - rates can be very high, so shop around",
+      "Major cities like Dallas and Houston limit refinancing to 4 times maximum",
+      "In cities with ordinances, each payment must reduce your principal by at least 25%",
+      "All fees and the total cost of the loan must be disclosed before you sign"
+    ],
+    "disclaimer": "This information is for general guidance only and does not constitute legal advice. Texas lending laws and local ordinances may change. For specific advice regarding your situation, please consult a licensed attorney or contact the OCCC directly at occc.texas.gov."
+  }
+}

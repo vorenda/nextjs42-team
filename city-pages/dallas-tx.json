@@ -1,0 +1,87 @@
+{
+  "id": "dallas-tx",
+  "city": "Dallas",
+  "slug": "dallas",
+  "state": "Texas",
+  "stateCode": "TX",
+  "stateSlug": "texas",
+  "countyName": "Dallas County",
+
+  "seo": {
+    "title": "Title Loans in Dallas, TX | Direct Title Loans Near Reunion Tower",
+    "metaDescription": "Get fast title loans in Dallas, TX. Located near Reunion Tower off I-35E Exit 428A. Call (214) 555-0123 for same-day cash.",
+    "canonicalUrl": "/locations/texas/dallas"
+  },
+
+  "hero": {
+    "h1": "Fast Title Loans in Dallas, TX",
+    "ctaText": "Apply Now",
+    "ctaUrl": "/apply?location=dallas-tx"
+  },
+
+  "localProof": {
+    "directions": "Located at 1234 Main Street in Downtown Dallas, right across from Reunion Tower. Take I-35E to Exit 428A (Commerce St) and head east toward downtown. Our office is just minutes from the Sixth Floor Museum at Dealey Plaza and the Perot Museum of Nature and Science, with easy access from Plano, Irving, and Arlington.",
+    "landmarks": ["Reunion Tower", "Dallas Arboretum and Botanical Garden", "Sixth Floor Museum at Dealey Plaza", "Perot Museum of Nature and Science", "AT&T Stadium", "Dallas World Aquarium"],
+    "highway": "I-35E",
+    "exit": "Exit 428A (Commerce St)"
+  },
+
+  "nap": {
+    "name": "Direct Title Loans of Dallas",
+    "street": "1234 Main Street, Suite 200",
+    "city": "Dallas",
+    "state": "TX",
+    "zip": "75201",
+    "phone": "(214) 555-0123",
+    "coordinates": { "latitude": 32.7767, "longitude": -96.7970 }
+  },
+
+  "productLinks": {
+    "intro": "Services available at this branch:",
+    "services": [
+      { "name": "Car Title Loans", "slug": "car-title-loans", "url": "/services/car-title-loans" },
+      { "name": "Motorcycle Title Loans", "slug": "motorcycle-title-loans", "url": "/services/motorcycle-title-loans" },
+      { "name": "RV Title Loans", "slug": "rv-title-loans", "url": "/services/rv-title-loans" },
+      { "name": "Commercial Truck Title Loans", "slug": "commercial-truck-title-loans", "url": "/services/commercial-truck-title-loans" },
+      { "name": "Title Loan Refinancing", "slug": "title-loan-refinancing", "url": "/services/title-loan-refinancing" },
+      { "name": "Online Title Loans", "slug": "online-title-loans", "url": "/services/online-title-loans" },
+      { "name": "Bad Credit Title Loans", "slug": "bad-credit-title-loans", "url": "/services/bad-credit-title-loans" },
+      { "name": "Same Day Title Loans", "slug": "same-day-title-loans", "url": "/services/same-day-title-loans" }
+    ]
+  },
+
+  "stateCompliance": {
+    "headline": "Understanding Title Loans Laws in Texas",
+    "intro": "Texas allows title loans through licensed Credit Access Businesses (CABs). While state regulations are permissive, many major cities including Dallas and Houston have enacted local ordinances to provide additional consumer protections.",
+    "keyPoints": [
+      "All title lenders must be licensed as Credit Access Businesses by the Texas OCCC",
+      "Texas does not cap APR - rates can be very high, so shop around",
+      "Major cities like Dallas and Houston limit refinancing to 4 times maximum",
+      "In cities with ordinances, each payment must reduce your principal by at least 25%",
+      "All fees and the total cost of the loan must be disclosed before you sign"
+    ],
+    "regulatoryBody": "Texas OCCC",
+    "disclaimer": "This information is for general guidance only and does not constitute legal advice. Texas lending laws and local ordinances may change. For specific advice regarding your situation, please consult a licensed attorney or contact the OCCC directly at occc.texas.gov."
+  },
+
+  "nearbyLocations": {
+    "intro": "Can't make it to our Dallas location? We also serve:",
+    "cities": [
+      { "name": "Houston", "slug": "houston", "stateSlug": "texas", "url": "/locations/texas/houston", "distanceMiles": 240 }
+    ]
+  },
+
+  "faq": [
+    { "question": "Where is your Dallas location?", "answer": "Our Dallas branch is at 1234 Main Street, Suite 200, near Reunion Tower off I-35E Exit 428A (Commerce St)." },
+    { "question": "What documents do I need?", "answer": "Bring your vehicle title, Texas ID, proof of income, and proof of residence." },
+    { "question": "How much can I borrow?", "answer": "Borrow $1,000 to $50,000 based on your vehicle's value." },
+    { "question": "Does Dallas have special title loan rules?", "answer": "Yes, Dallas has a local ordinance that limits refinancing to 4 times and requires each payment to reduce principal by at least 25%." }
+  ],
+
+  "breadcrumbs": [
+    { "label": "Home", "url": "/" },
+    { "label": "Locations", "url": "/locations" },
+    { "label": "Texas", "url": "/locations/texas" },
+    { "label": "Dallas", "url": "/locations/texas/dallas" }
+  ]
+}

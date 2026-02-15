@@ -1,0 +1,87 @@
+{
+  "id": "seattle-wa",
+  "city": "Seattle",
+  "slug": "seattle",
+  "state": "Washington",
+  "stateCode": "WA",
+  "stateSlug": "washington",
+  "countyName": "King County",
+
+  "seo": {
+    "title": "Title Loans in Seattle, WA | Direct Title Loans Near Space Needle",
+    "metaDescription": "Get fast title loans in Seattle, WA. Located near Pike Place Market off I-5 Exit 166. Call (206) 555-0192 for same-day cash.",
+    "canonicalUrl": "/locations/washington/seattle"
+  },
+
+  "hero": {
+    "h1": "Fast Title Loans in Seattle, WA",
+    "ctaText": "Apply Now",
+    "ctaUrl": "/apply?location=seattle-wa"
+  },
+
+  "localProof": {
+    "directions": "Located at 321 Pine Street in Downtown Seattle, just blocks from Pike Place Market and the Space Needle. Take I-5 to Exit 166 (Mercer St/Seattle Center) or Exit 164A (Seneca St/Downtown). Our office is near Chihuly Garden and Glass, convenient for residents of Bellevue, Renton, Kirkland, and Redmond.",
+    "landmarks": ["Space Needle", "Pike Place Market", "Museum of Pop Culture", "Chihuly Garden and Glass", "Seattle Great Wheel", "Kerry Park"],
+    "highway": "I-5",
+    "exit": "Exit 166 (Mercer St/Seattle Center)"
+  },
+
+  "nap": {
+    "name": "Direct Title Loans of Seattle",
+    "street": "321 Pine Street, Suite 500",
+    "city": "Seattle",
+    "state": "WA",
+    "zip": "98101",
+    "phone": "(206) 555-0192",
+    "coordinates": { "latitude": 47.6062, "longitude": -122.3321 }
+  },
+
+  "productLinks": {
+    "intro": "Services available at this branch:",
+    "services": [
+      { "name": "Car Title Loans", "slug": "car-title-loans", "url": "/services/car-title-loans" },
+      { "name": "Motorcycle Title Loans", "slug": "motorcycle-title-loans", "url": "/services/motorcycle-title-loans" },
+      { "name": "RV Title Loans", "slug": "rv-title-loans", "url": "/services/rv-title-loans" },
+      { "name": "Commercial Truck Title Loans", "slug": "commercial-truck-title-loans", "url": "/services/commercial-truck-title-loans" },
+      { "name": "Title Loan Refinancing", "slug": "title-loan-refinancing", "url": "/services/title-loan-refinancing" },
+      { "name": "Online Title Loans", "slug": "online-title-loans", "url": "/services/online-title-loans" },
+      { "name": "Bad Credit Title Loans", "slug": "bad-credit-title-loans", "url": "/services/bad-credit-title-loans" },
+      { "name": "Same Day Title Loans", "slug": "same-day-title-loans", "url": "/services/same-day-title-loans" }
+    ]
+  },
+
+  "stateCompliance": {
+    "headline": "Understanding Title Loans Laws in Washington",
+    "intro": "Washington State provides moderate protections for title loan borrowers through tiered interest rate caps and licensing requirements. The Department of Financial Institutions (DFI) oversees all consumer loan companies in the state.",
+    "keyPoints": [
+      "All title lenders must be licensed by the Washington DFI",
+      "Interest rates are capped: 25% on first $500, 21% on $500-$1,000, 15% over $1,000",
+      "Minimum loan term is 60 days for small loans",
+      "Wage assignment clauses are prohibited in Washington",
+      "You can prepay your loan at any time without penalty"
+    ],
+    "regulatoryBody": "Washington DFI",
+    "disclaimer": "This information is for general guidance only and does not constitute legal advice. Washington lending laws may change. For specific advice regarding your situation, please consult a licensed attorney or contact the DFI directly at dfi.wa.gov."
+  },
+
+  "nearbyLocations": {
+    "intro": "Can't make it to our Seattle location? We also serve:",
+    "cities": [
+      { "name": "Tacoma", "slug": "tacoma", "stateSlug": "washington", "url": "/locations/washington/tacoma", "distanceMiles": 34 }
+    ]
+  },
+
+  "faq": [
+    { "question": "Where is your Seattle location?", "answer": "Our Seattle branch is at 321 Pine Street, Suite 500, near Pike Place Market off I-5 Exit 166 (Mercer St/Seattle Center)." },
+    { "question": "What documents do I need?", "answer": "Bring your vehicle title, Washington State ID, proof of income, and proof of residence." },
+    { "question": "How much can I borrow?", "answer": "Borrow $1,000 to $50,000 based on your vehicle's value." },
+    { "question": "Does Washington have interest rate caps?", "answer": "Yes, Washington caps interest rates at 25% on the first $500, 21% on $500-$1,000, and 15% on amounts over $1,000." }
+  ],
+
+  "breadcrumbs": [
+    { "label": "Home", "url": "/" },
+    { "label": "Locations", "url": "/locations" },
+    { "label": "Washington", "url": "/locations/washington" },
+    { "label": "Seattle", "url": "/locations/washington/seattle" }
+  ]
+}

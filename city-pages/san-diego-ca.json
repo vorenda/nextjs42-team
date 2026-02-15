@@ -1,0 +1,87 @@
+{
+  "id": "san-diego-ca",
+  "city": "San Diego",
+  "slug": "san-diego",
+  "state": "California",
+  "stateCode": "CA",
+  "stateSlug": "california",
+  "countyName": "San Diego County",
+
+  "seo": {
+    "title": "Title Loans in San Diego, CA | Direct Title Loans Near San Diego Zoo",
+    "metaDescription": "Get fast title loans in San Diego, CA. Located near Balboa Park off I-5 Exit 17. Call (619) 555-0183 for same-day cash.",
+    "canonicalUrl": "/locations/california/san-diego"
+  },
+
+  "hero": {
+    "h1": "Fast Title Loans in San Diego, CA",
+    "ctaText": "Apply Now",
+    "ctaUrl": "/apply?location=san-diego-ca"
+  },
+
+  "localProof": {
+    "directions": "Located at 789 Broadway in Downtown San Diego, just blocks from Balboa Park and the San Diego Zoo. Take I-5 to Exit 17 (Sea World Dr) or CA-163 to Exit 3 (10th Ave). Our office is a short drive from Petco Park and the USS Midway Museum, convenient for residents of Chula Vista, La Mesa, and El Cajon.",
+    "landmarks": ["San Diego Zoo", "Balboa Park", "USS Midway Museum", "Petco Park", "SeaWorld San Diego", "La Jolla Cove"],
+    "highway": "I-5",
+    "exit": "Exit 17 (Sea World Dr)"
+  },
+
+  "nap": {
+    "name": "Direct Title Loans of San Diego",
+    "street": "789 Broadway, Suite 150",
+    "city": "San Diego",
+    "state": "CA",
+    "zip": "92101",
+    "phone": "(619) 555-0183",
+    "coordinates": { "latitude": 32.7157, "longitude": -117.1611 }
+  },
+
+  "productLinks": {
+    "intro": "Services available at this branch:",
+    "services": [
+      { "name": "Car Title Loans", "slug": "car-title-loans", "url": "/services/car-title-loans" },
+      { "name": "Motorcycle Title Loans", "slug": "motorcycle-title-loans", "url": "/services/motorcycle-title-loans" },
+      { "name": "RV Title Loans", "slug": "rv-title-loans", "url": "/services/rv-title-loans" },
+      { "name": "Commercial Truck Title Loans", "slug": "commercial-truck-title-loans", "url": "/services/commercial-truck-title-loans" },
+      { "name": "Title Loan Refinancing", "slug": "title-loan-refinancing", "url": "/services/title-loan-refinancing" },
+      { "name": "Online Title Loans", "slug": "online-title-loans", "url": "/services/online-title-loans" },
+      { "name": "Bad Credit Title Loans", "slug": "bad-credit-title-loans", "url": "/services/bad-credit-title-loans" },
+      { "name": "Same Day Title Loans", "slug": "same-day-title-loans", "url": "/services/same-day-title-loans" }
+    ]
+  },
+
+  "stateCompliance": {
+    "headline": "Understanding Title Loans Laws in California",
+    "intro": "California residents are protected by some of the nation's strictest lending regulations. The Department of Financial Protection and Innovation (DFPI) oversees all title loan lenders in the state.",
+    "keyPoints": [
+      "All title loan lenders must be licensed by the California DFPI",
+      "Loans over $2,500 have no APR cap; loans $2,500 or less are capped at approximately 30%",
+      "You have the right to rescind certain transactions within 2 business days",
+      "All fees and APR must be fully disclosed before you sign",
+      "You can prepay your loan at any time without penalty"
+    ],
+    "regulatoryBody": "California DFPI",
+    "disclaimer": "This information is for general guidance only and does not constitute legal advice. California lending laws may change. For specific advice regarding your situation, please consult a licensed attorney or contact the DFPI directly at dfpi.ca.gov."
+  },
+
+  "nearbyLocations": {
+    "intro": "Can't make it to our San Diego location? We also serve:",
+    "cities": [
+      { "name": "Los Angeles", "slug": "los-angeles", "stateSlug": "california", "url": "/locations/california/los-angeles", "distanceMiles": 120 }
+    ]
+  },
+
+  "faq": [
+    { "question": "Where is your San Diego location?", "answer": "Our San Diego branch is at 789 Broadway, Suite 150, near Balboa Park off I-5 Exit 17 (Sea World Dr) or CA-163 Exit 3 (10th Ave)." },
+    { "question": "What documents do I need?", "answer": "Bring your vehicle title, California ID, proof of income, and proof of residence." },
+    { "question": "How much can I borrow?", "answer": "Borrow $1,000 to $50,000 based on your vehicle's value." },
+    { "question": "Do you serve North County?", "answer": "Yes, we serve all of San Diego County including Chula Vista, La Mesa, El Cajon, National City, Coronado, Escondido, Carlsbad, and Oceanside." }
+  ],
+
+  "breadcrumbs": [
+    { "label": "Home", "url": "/" },
+    { "label": "Locations", "url": "/locations" },
+    { "label": "California", "url": "/locations/california" },
+    { "label": "San Diego", "url": "/locations/california/san-diego" }
+  ]
+}

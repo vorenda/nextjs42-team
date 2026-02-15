@@ -1,0 +1,63 @@
+{
+  "stateCode": "CA",
+  "stateName": "California",
+  "serviceNiche": "Title Loans",
+  "lastUpdated": "2025-02-15",
+  "researchSources": [
+    "California Department of Financial Protection and Innovation (DFPI)",
+    "California Financing Law (CFL)",
+    "California Civil Code"
+  ],
+  "legalStatus": {
+    "isLegal": true,
+    "loanTypeAllowed": "Vehicle title loans under California Financing Law",
+    "restrictions": "Lenders must be licensed by DFPI. Strict consumer protection requirements."
+  },
+  "regulations": {
+    "maxLoanAmount": "No statutory maximum",
+    "maxAPR": "No cap for loans over $2,500; approximately 30% annual simple interest for loans $2,500 or less",
+    "maxLoanTerm": "No statutory maximum",
+    "allowsRollover": false,
+    "coolingOffPeriod": "Restricted rollover practices"
+  },
+  "fees": {
+    "maxOriginationFee": "Included in rate calculations",
+    "maxLatePaymentFee": "Regulated under CFL"
+  },
+  "licensing": {
+    "required": true,
+    "licenseType": "California Financing Law (CFL) License",
+    "regulatoryBody": "Department of Financial Protection and Innovation (DFPI)",
+    "regulatoryUrl": "https://dfpi.ca.gov"
+  },
+  "consumerProtections": {
+    "rightToRescind": {
+      "available": true,
+      "period": "2 business days for motor vehicle sales finance transactions"
+    },
+    "requiredDisclosures": [
+      "Annual Percentage Rate (APR)",
+      "Total finance charges",
+      "Total amount financed",
+      "Payment schedule",
+      "Prepayment rights"
+    ],
+    "prohibitedPractices": [
+      "Predatory rollover practices",
+      "Charging fees not disclosed upfront",
+      "Operating without CFL license"
+    ]
+  },
+  "cityPageContent": {
+    "headline": "Understanding Title Loans Laws in California",
+    "intro": "California residents are protected by some of the nation's strictest lending regulations. The Department of Financial Protection and Innovation (DFPI) oversees all title loan lenders in the state.",
+    "keyPoints": [
+      "All title loan lenders must be licensed by the California DFPI",
+      "Loans over $2,500 have no APR cap; loans $2,500 or less are capped at approximately 30%",
+      "You have the right to rescind certain transactions within 2 business days",
+      "All fees and APR must be fully disclosed before you sign",
+      "You can prepay your loan at any time without penalty"
+    ],
+    "disclaimer": "This information is for general guidance only and does not constitute legal advice. California lending laws may change. For specific advice regarding your situation, please consult a licensed attorney or contact the DFPI directly at dfpi.ca.gov."
+  }
+}

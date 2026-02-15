@@ -1,0 +1,87 @@
+{
+  "id": "tacoma-wa",
+  "city": "Tacoma",
+  "slug": "tacoma",
+  "state": "Washington",
+  "stateCode": "WA",
+  "stateSlug": "washington",
+  "countyName": "Pierce County",
+
+  "seo": {
+    "title": "Title Loans in Tacoma, WA | Direct Title Loans Near Point Defiance Zoo",
+    "metaDescription": "Get fast title loans in Tacoma, WA. Located near Museum of Glass off I-5 Exit 133. Call (253) 555-0178 for same-day cash.",
+    "canonicalUrl": "/locations/washington/tacoma"
+  },
+
+  "hero": {
+    "h1": "Fast Title Loans in Tacoma, WA",
+    "ctaText": "Apply Now",
+    "ctaUrl": "/apply?location=tacoma-wa"
+  },
+
+  "localProof": {
+    "directions": "Located at 890 Pacific Avenue in Downtown Tacoma, near the Museum of Glass and Tacoma Art Museum. Take I-5 to Exit 133 (I-705/City Center) or Exit 132 (SR-16/Gig Harbor). Our office is close to Wright Park and LeMay - America's Car Museum, convenient for residents of Lakewood, University Place, Puyallup, and Federal Way.",
+    "landmarks": ["Point Defiance Zoo & Aquarium", "Museum of Glass", "Tacoma Art Museum", "Stadium High School", "Wright Park", "LeMay - America's Car Museum"],
+    "highway": "I-5",
+    "exit": "Exit 133 (I-705/City Center)"
+  },
+
+  "nap": {
+    "name": "Direct Title Loans of Tacoma",
+    "street": "890 Pacific Avenue, Suite 250",
+    "city": "Tacoma",
+    "state": "WA",
+    "zip": "98402",
+    "phone": "(253) 555-0178",
+    "coordinates": { "latitude": 47.2529, "longitude": -122.4443 }
+  },
+
+  "productLinks": {
+    "intro": "Services available at this branch:",
+    "services": [
+      { "name": "Car Title Loans", "slug": "car-title-loans", "url": "/services/car-title-loans" },
+      { "name": "Motorcycle Title Loans", "slug": "motorcycle-title-loans", "url": "/services/motorcycle-title-loans" },
+      { "name": "RV Title Loans", "slug": "rv-title-loans", "url": "/services/rv-title-loans" },
+      { "name": "Commercial Truck Title Loans", "slug": "commercial-truck-title-loans", "url": "/services/commercial-truck-title-loans" },
+      { "name": "Title Loan Refinancing", "slug": "title-loan-refinancing", "url": "/services/title-loan-refinancing" },
+      { "name": "Online Title Loans", "slug": "online-title-loans", "url": "/services/online-title-loans" },
+      { "name": "Bad Credit Title Loans", "slug": "bad-credit-title-loans", "url": "/services/bad-credit-title-loans" },
+      { "name": "Same Day Title Loans", "slug": "same-day-title-loans", "url": "/services/same-day-title-loans" }
+    ]
+  },
+
+  "stateCompliance": {
+    "headline": "Understanding Title Loans Laws in Washington",
+    "intro": "Washington State provides moderate protections for title loan borrowers through tiered interest rate caps and licensing requirements. The Department of Financial Institutions (DFI) oversees all consumer loan companies in the state.",
+    "keyPoints": [
+      "All title lenders must be licensed by the Washington DFI",
+      "Interest rates are capped: 25% on first $500, 21% on $500-$1,000, 15% over $1,000",
+      "Minimum loan term is 60 days for small loans",
+      "Wage assignment clauses are prohibited in Washington",
+      "You can prepay your loan at any time without penalty"
+    ],
+    "regulatoryBody": "Washington DFI",
+    "disclaimer": "This information is for general guidance only and does not constitute legal advice. Washington lending laws may change. For specific advice regarding your situation, please consult a licensed attorney or contact the DFI directly at dfi.wa.gov."
+  },
+
+  "nearbyLocations": {
+    "intro": "Can't make it to our Tacoma location? We also serve:",
+    "cities": [
+      { "name": "Seattle", "slug": "seattle", "stateSlug": "washington", "url": "/locations/washington/seattle", "distanceMiles": 34 }
+    ]
+  },
+
+  "faq": [
+    { "question": "Where is your Tacoma location?", "answer": "Our Tacoma branch is at 890 Pacific Avenue, Suite 250, near the Museum of Glass off I-5 Exit 133 (I-705/City Center)." },
+    { "question": "What documents do I need?", "answer": "Bring your vehicle title, Washington State ID, proof of income, and proof of residence." },
+    { "question": "How much can I borrow?", "answer": "Borrow $1,000 to $50,000 based on your vehicle's value." },
+    { "question": "Does Washington have interest rate caps?", "answer": "Yes, Washington caps interest rates at 25% on the first $500, 21% on $500-$1,000, and 15% on amounts over $1,000." }
+  ],
+
+  "breadcrumbs": [
+    { "label": "Home", "url": "/" },
+    { "label": "Locations", "url": "/locations" },
+    { "label": "Washington", "url": "/locations/washington" },
+    { "label": "Tacoma", "url": "/locations/washington/tacoma" }
+  ]
+}

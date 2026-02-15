@@ -1,0 +1,366 @@
+{
+  "mode": "multi-state",
+  "totalLocations": 6,
+  "generatedAt": "2026-02-15T00:00:00Z",
+  "states": [
+    {
+      "name": "California",
+      "code": "CA",
+      "cityCount": 2
+    },
+    {
+      "name": "Texas",
+      "code": "TX",
+      "cityCount": 2
+    },
+    {
+      "name": "Washington",
+      "code": "WA",
+      "cityCount": 2
+    }
+  ],
+  "locations": [
+    {
+      "id": "los-angeles-ca",
+      "name": "Los Angeles",
+      "slug": "los-angeles",
+      "state": "California",
+      "stateCode": "CA",
+      "countyName": "Los Angeles County",
+      "localAreaCode": "213",
+      "coordinates": {
+        "latitude": 34.0522,
+        "longitude": -118.2437
+      },
+      "localFacts": {
+        "landmarks": [
+          "Hollywood Sign",
+          "Griffith Observatory",
+          "Getty Center",
+          "Santa Monica Pier",
+          "Walt Disney Concert Hall",
+          "The Grove Shopping Center"
+        ],
+        "highways": [
+          "I-5",
+          "I-10",
+          "I-405",
+          "US-101",
+          "CA-110"
+        ],
+        "majorExits": [
+          "I-405 Exit 55A (Getty Center Dr)",
+          "I-10 Exit 3A (Lincoln Blvd)",
+          "I-5 Exit 137 (Los Feliz Blvd)",
+          "US-101 Exit 6B (Hollywood Blvd)"
+        ],
+        "neighboringTowns": [
+          "Glendale",
+          "Burbank",
+          "Santa Monica",
+          "Pasadena",
+          "Culver City",
+          "Inglewood",
+          "Beverly Hills",
+          "West Hollywood"
+        ]
+      },
+      "neuralMesh": {
+        "ringPosition": 0,
+        "neighbors": [
+          {
+            "id": "san-diego-ca",
+            "name": "San Diego",
+            "slug": "san-diego",
+            "distanceMiles": 120
+          }
+        ]
+      }
+    },
+    {
+      "id": "san-diego-ca",
+      "name": "San Diego",
+      "slug": "san-diego",
+      "state": "California",
+      "stateCode": "CA",
+      "countyName": "San Diego County",
+      "localAreaCode": "619",
+      "coordinates": {
+        "latitude": 32.7157,
+        "longitude": -117.1611
+      },
+      "localFacts": {
+        "landmarks": [
+          "San Diego Zoo",
+          "Balboa Park",
+          "USS Midway Museum",
+          "Petco Park",
+          "SeaWorld San Diego",
+          "La Jolla Cove"
+        ],
+        "highways": [
+          "I-5",
+          "I-8",
+          "I-15",
+          "CA-163",
+          "CA-94"
+        ],
+        "majorExits": [
+          "I-5 Exit 17 (Sea World Dr)",
+          "I-8 Exit 2 (Sports Arena Blvd)",
+          "I-15 Exit 16 (Miramar Rd)",
+          "CA-163 Exit 3 (10th Ave)"
+        ],
+        "neighboringTowns": [
+          "Chula Vista",
+          "La Mesa",
+          "El Cajon",
+          "National City",
+          "Coronado",
+          "Escondido",
+          "Carlsbad",
+          "Oceanside"
+        ]
+      },
+      "neuralMesh": {
+        "ringPosition": 1,
+        "neighbors": [
+          {
+            "id": "los-angeles-ca",
+            "name": "Los Angeles",
+            "slug": "los-angeles",
+            "distanceMiles": 120
+          }
+        ]
+      }
+    },
+    {
+      "id": "dallas-tx",
+      "name": "Dallas",
+      "slug": "dallas",
+      "state": "Texas",
+      "stateCode": "TX",
+      "countyName": "Dallas County",
+      "localAreaCode": "214",
+      "coordinates": {
+        "latitude": 32.7767,
+        "longitude": -96.7970
+      },
+      "localFacts": {
+        "landmarks": [
+          "Reunion Tower",
+          "Dallas Arboretum and Botanical Garden",
+          "Sixth Floor Museum at Dealey Plaza",
+          "Perot Museum of Nature and Science",
+          "AT&T Stadium",
+          "Dallas World Aquarium"
+        ],
+        "highways": [
+          "I-35E",
+          "I-30",
+          "I-45",
+          "I-20",
+          "US-75"
+        ],
+        "majorExits": [
+          "I-35E Exit 428A (Commerce St)",
+          "I-30 Exit 44B (Downtown Dallas)",
+          "I-45 Exit 284 (Martin Luther King Jr Blvd)",
+          "US-75 Exit 1A (Woodall Rodgers)"
+        ],
+        "neighboringTowns": [
+          "Plano",
+          "Irving",
+          "Arlington",
+          "Garland",
+          "Mesquite",
+          "Richardson",
+          "Carrollton",
+          "Grand Prairie"
+        ]
+      },
+      "neuralMesh": {
+        "ringPosition": 0,
+        "neighbors": [
+          {
+            "id": "houston-tx",
+            "name": "Houston",
+            "slug": "houston",
+            "distanceMiles": 240
+          }
+        ]
+      }
+    },
+    {
+      "id": "houston-tx",
+      "name": "Houston",
+      "slug": "houston",
+      "state": "Texas",
+      "stateCode": "TX",
+      "countyName": "Harris County",
+      "localAreaCode": "713",
+      "coordinates": {
+        "latitude": 29.7604,
+        "longitude": -95.3698
+      },
+      "localFacts": {
+        "landmarks": [
+          "Space Center Houston",
+          "Houston Museum of Natural Science",
+          "Houston Zoo",
+          "Minute Maid Park",
+          "Toyota Center",
+          "Buffalo Bayou Park"
+        ],
+        "highways": [
+          "I-10",
+          "I-45",
+          "I-69",
+          "I-610",
+          "US-59"
+        ],
+        "majorExits": [
+          "I-45 Exit 47A (Downtown Houston)",
+          "I-10 Exit 768A (Smith St)",
+          "I-610 Exit 9A (Galleria)",
+          "US-59 Exit 131B (Kirby Dr)"
+        ],
+        "neighboringTowns": [
+          "Pasadena",
+          "Sugar Land",
+          "Pearland",
+          "Missouri City",
+          "Katy",
+          "The Woodlands",
+          "Humble",
+          "Bellaire"
+        ]
+      },
+      "neuralMesh": {
+        "ringPosition": 1,
+        "neighbors": [
+          {
+            "id": "dallas-tx",
+            "name": "Dallas",
+            "slug": "dallas",
+            "distanceMiles": 240
+          }
+        ]
+      }
+    },
+    {
+      "id": "seattle-wa",
+      "name": "Seattle",
+      "slug": "seattle",
+      "state": "Washington",
+      "stateCode": "WA",
+      "countyName": "King County",
+      "localAreaCode": "206",
+      "coordinates": {
+        "latitude": 47.6062,
+        "longitude": -122.3321
+      },
+      "localFacts": {
+        "landmarks": [
+          "Space Needle",
+          "Pike Place Market",
+          "Museum of Pop Culture",
+          "Chihuly Garden and Glass",
+          "Seattle Great Wheel",
+          "Kerry Park"
+        ],
+        "highways": [
+          "I-5",
+          "I-90",
+          "I-405",
+          "SR-99",
+          "SR-520"
+        ],
+        "majorExits": [
+          "I-5 Exit 166 (Mercer St/Seattle Center)",
+          "I-5 Exit 164A (Seneca St/Downtown)",
+          "I-90 Exit 3 (Rainier Ave)",
+          "SR-99 Exit (Battery St Tunnel)"
+        ],
+        "neighboringTowns": [
+          "Bellevue",
+          "Renton",
+          "Shoreline",
+          "Burien",
+          "Tukwila",
+          "Kirkland",
+          "Redmond",
+          "Federal Way"
+        ]
+      },
+      "neuralMesh": {
+        "ringPosition": 0,
+        "neighbors": [
+          {
+            "id": "tacoma-wa",
+            "name": "Tacoma",
+            "slug": "tacoma",
+            "distanceMiles": 34
+          }
+        ]
+      }
+    },
+    {
+      "id": "tacoma-wa",
+      "name": "Tacoma",
+      "slug": "tacoma",
+      "state": "Washington",
+      "stateCode": "WA",
+      "countyName": "Pierce County",
+      "localAreaCode": "253",
+      "coordinates": {
+        "latitude": 47.2529,
+        "longitude": -122.4443
+      },
+      "localFacts": {
+        "landmarks": [
+          "Point Defiance Zoo & Aquarium",
+          "Museum of Glass",
+          "Tacoma Art Museum",
+          "Stadium High School",
+          "Wright Park",
+          "LeMay - America's Car Museum"
+        ],
+        "highways": [
+          "I-5",
+          "I-705",
+          "SR-16",
+          "SR-7",
+          "SR-509"
+        ],
+        "majorExits": [
+          "I-5 Exit 133 (I-705/City Center)",
+          "I-5 Exit 132 (SR-16/Gig Harbor)",
+          "I-705 Exit 1 (Schuster Pkwy)",
+          "SR-16 Exit 3 (Pearl St)"
+        ],
+        "neighboringTowns": [
+          "Lakewood",
+          "University Place",
+          "Federal Way",
+          "Puyallup",
+          "Fircrest",
+          "Parkland",
+          "Fife",
+          "Gig Harbor"
+        ]
+      },
+      "neuralMesh": {
+        "ringPosition": 1,
+        "neighbors": [
+          {
+            "id": "seattle-wa",
+            "name": "Seattle",
+            "slug": "seattle",
+            "distanceMiles": 34
+          }
+        ]
+      }
+    }
+  ]
+}
